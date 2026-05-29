@@ -1,0 +1,14 @@
+p
+{
+    background-color: beige;
+    width: 400px;
+    height: 400px;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: 'f';
+    font-variant: small-caps;
+    text-align: justify;
+    word-break: break-all;
+}
